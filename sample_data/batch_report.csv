@@ -1,0 +1,15 @@
+file,urgency,category,review_needed,redactions_total,one_line_summary
+ticket-0901.txt,HIGH,Fraud,no,9,Customer reports a payment they do not recognise and asks for the card to be stopped.
+ticket-0902.txt,MEDIUM,Billing,no,4,Customer queries a charge and asks what it relates to.
+ticket-0903.txt,LOW,Account access,no,3,Customer cannot sign in and asks for help getting back into the account.
+ticket-0904.txt,MEDIUM,Delivery,yes,5,Customer is chasing an order that has not arrived when expected.
+ticket-0905.txt,HIGH,Fraud,yes,11,Customer reports a payment they do not recognise and asks for the card to be stopped.
+ticket-0906.txt,LOW,General,no,2,Customer asks a general question about their account.
+ticket-0907.txt,MEDIUM,Billing,no,6,Customer queries a charge and asks what it relates to.
+ticket-0908.txt,LOW,Delivery,no,3,Customer is chasing an order that has not arrived when expected.
+ticket-0909.txt,MEDIUM,Account access,yes,4,Customer cannot sign in and asks for help getting back into the account.
+ticket-0910.txt,LOW,General,no,1,Customer asks a general question about their account.
+ticket-0911.txt,MEDIUM,Delivery,no,4,Customer is chasing an order that has not arrived when expected.
+ticket-0912.txt,HIGH,Billing,no,7,Customer queries a charge and asks what it relates to.
+ticket-0913.txt,LOW,Account access,no,2,Customer cannot sign in and asks for help getting back into the account.
+ticket-0914.txt,MEDIUM,Fraud,yes,8,Customer reports a payment they do not recognise and asks for the card to be stopped.

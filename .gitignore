@@ -1,0 +1,6 @@
+# Databases are built by ingest.py, not committed.
+*.db
+__pycache__/
+# A generated report is output, not source.
+report.md
+report.html
